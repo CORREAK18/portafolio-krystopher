@@ -24,10 +24,6 @@ export default function AcercaDe() {
             <a href={perfiles.correak18} target="_blank" rel="noreferrer"><Icono nombre="github" /> CORREAK18 <Icono nombre="flecha" tamano={13} /></a>
           </div>
         </Aparicion>
-        <Aparicion clases="about-portrait" retraso={100}>
-          <img src="./recursos/foto-krystopher.png" alt="Krystopher Correa" />
-          <span className="portrait-caption">BACHILLER EN INGENIERÍA INFORMÁTICA<br />UNIVERSIDAD NACIONAL DE PIURA</span>
-        </Aparicion>
       </section>
 
       <section className="content-section">

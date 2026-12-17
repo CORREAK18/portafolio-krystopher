@@ -35,7 +35,6 @@ Los archivos listos para publicar quedarán en `dist/`.
 
 - El CV resumido está en `public/cv-resumen.pdf`.
 - El CV documentado completo está en `public/cv-documentado.pdf`.
-- La foto del perfil está en `public/recursos/foto-krystopher.png`.
 - Las páginas están en `src/paginas/`, los componentes en `src/componentes/` y los datos en `src/datos/proyectos.js`.
 - La configuración obligatoria de Vite está en `vite.config.js`; el despliegue de GitHub Pages, en `.github/workflows/publicar.yml`.
 
