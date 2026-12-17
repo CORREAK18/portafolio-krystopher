@@ -1084,6 +1084,39 @@ to {
 .content-section .section-heading {
   margin-bottom:28px
 }
+.cv-downloads-section {
+  padding-top:34px
+}
+.cv-downloads {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px
+}
+.cv-download-card {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:22px;
+  min-height:150px;
+  padding:20px;
+  border:1px solid var(--borde);
+  background:#fbfbf7
+}
+.cv-download-card h3 {
+  margin:0 0 8px;
+  font-size:15px
+}
+.cv-download-card p {
+  max-width:390px;
+  margin:0;
+  color:var(--texto-secundario);
+  font-size:12px;
+  line-height:1.65
+}
+.cv-download-card .text-link {
+  font-size:11px
+}
 .timeline {
   display:grid;
   gap:0
@@ -1434,6 +1467,9 @@ to {
 .interior-page {
   padding-top:55px;
   padding-bottom:70px
+}
+.cv-downloads {
+  grid-template-columns:1fr
 }
 .page-intro {
   align-items:start;

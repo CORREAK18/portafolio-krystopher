@@ -24,7 +24,7 @@ export default function Inicio() {
           </Aparicion>
           <Aparicion retraso={200} clases="hero-actions">
             <Link to="/proyectos" className="button button-primary">Ver proyectos <Icono nombre="flechaDerecha" tamano={17} /></Link>
-            <a href="./cv-resumen.pdf" className="button button-secondary" download>Descargar CV <Icono nombre="descargar" tamano={16} /></a>
+            <a href="./cv-resumen.pdf" className="button button-secondary" download>CV resumido <Icono nombre="descargar" tamano={16} /></a>
           </Aparicion>
           <Aparicion retraso={250} clases="hero-social-row">
             <span>GITHUB</span>

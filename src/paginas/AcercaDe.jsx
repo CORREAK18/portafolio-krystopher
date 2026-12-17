@@ -26,10 +26,25 @@ export default function AcercaDe() {
         </Aparicion>
       </section>
 
+      <section className="content-section cv-downloads-section">
+        <div className="section-heading">
+          <div><span className="eyebrow">DOCUMENTOS</span><h2>Descarga mi CV<span className="accent-dot">.</span></h2></div>
+        </div>
+        <div className="cv-downloads">
+          <Aparicion clases="cv-download-card">
+            <div><h3>CV resumido</h3><p>Versión de una página con mi perfil, formación y experiencia principal.</p></div>
+            <a className="text-link" href="./cv-resumen.pdf" download>Descargar <Icono nombre="descargar" tamano={16} /></a>
+          </Aparicion>
+          <Aparicion clases="cv-download-card" retraso={70}>
+            <div><h3>CV documentado</h3><p>Versión completa con constancias y documentos que respaldan mi formación y experiencia.</p></div>
+            <a className="text-link" href="./cv-documentado.pdf" download>Descargar <Icono nombre="descargar" tamano={16} /></a>
+          </Aparicion>
+        </div>
+      </section>
+
       <section className="content-section">
         <div className="section-heading">
           <div><span className="eyebrow">EXPERIENCIA</span><h2>Mi trayectoria<span className="accent-dot">.</span></h2></div>
-          <a className="text-link" href="./cv-resumen.pdf" download>Descargar CV <Icono nombre="descargar" tamano={16} /></a>
         </div>
         <div className="timeline">
           {experienciaLaboral.map((experiencia, indice) => (
@@ -65,7 +80,6 @@ export default function AcercaDe() {
       <section className="content-section certificate-section">
         <div className="section-heading">
           <div><span className="eyebrow">CURSOS Y RECONOCIMIENTOS</span><h2>Formación complementaria<span className="accent-dot">.</span></h2></div>
-          <a className="text-link" href="./cv-documentado.pdf" download>Descargar CV documentado <Icono nombre="descargar" tamano={16} /></a>
         </div>
         <div className="certificate-list">
           {certificados.map((certificado, indice) => (
