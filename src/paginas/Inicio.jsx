@@ -34,8 +34,14 @@ export default function Inicio() {
         </div>
 
         <Aparicion clases="hero-visual" retraso={100}>
-          <div className="portrait-frame">
-            <img src="./recursos/foto-krystopher.png" alt="Foto de Krystopher Correa" />
+          <div className="hero-brand-card" aria-label="Identidad visual de Krystopher Correa">
+            <div className="brand-card-top"><span>KC / 01</span><span>PIURA · PERÚ</span></div>
+            <div className="brand-card-mark" aria-hidden="true">
+              <span className="brand-bracket">&lt;</span><span className="brand-initials">KC</span><span className="brand-bracket">/&gt;</span>
+              <span className="brand-mark-line" />
+            </div>
+            <div className="brand-card-name">KRYSTOPHER<br />CORREA JUAREZ</div>
+            <div className="brand-card-bottom"><span>SOFTWARE · DATOS · IA</span><Icono nombre="destello" tamano={17} /></div>
           </div>
           <div className="hero-skills-note">
             <span className="eyebrow">ÁREAS DE TRABAJO</span>
